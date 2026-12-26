@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download CallerTune for Android</title>
+<meta name="description" content="Download the latest CallerTune APK. See the version, release date, file size, Android requirements, release notes, a SHA-256 checksum and install instructions.">
+<meta name="theme-color" content="#101316">
+<meta name="color-scheme" content="dark">
+<meta property="og:site_name" content="CallerTune">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Download CallerTune for Android">
+<meta property="og:description" content="Download the latest CallerTune APK. See the version, release date, file size, Android requirements, release notes, a SHA-256 checksum and install instructions.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="bitter-var.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="dmsans-var.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script type="module" src="main.js"></script>
+</head>
+<body data-page="downloads">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header" class="site-header"><noscript><div class="wrap header-inner"><a class="brand" href="index.html"><span>CallerTune</span></a><nav class="nav" style="display:flex" aria-label="Main"><a href="features.html">Features</a><a href="screenshots.html">Screenshots</a><a href="downloads.html">Downloads</a><a href="releases.html">Releases</a><a href="open-source.html">Open source</a><a href="support.html">Support</a></nav></div></noscript></header>
+<main id="main">
+
+<div id="download-center">
+  <div class="wrap" style="padding-top:24px"><div class="state" data-state hidden></div></div>
+  <div class="wrap dl">
+    <div>
+      <span class="badge">Latest release</span>
+      <div class="dl__version"><span aria-hidden="true">v</span><b data-latest="version">&mdash;</b></div>
+      <p class="dl__title" data-latest="title"></p>
+      <p class="dl__summary" data-latest="summary"></p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="https://github.com/God-uchiha/callertune-updates/releases/latest" data-apk><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg><span data-apk-label>Download APK</span></a>
+        <a class="btn btn--ghost" href="https://github.com/God-uchiha/callertune-updates/releases" data-release-page>Release page on GitHub</a>
+      </div>
+    </div>
+    <dl class="spec">
+      <div data-hide-if-empty><dt>Released</dt><dd><time data-latest="date">&mdash;</time></dd></div>
+      <div data-hide-if-empty><dt>File size</dt><dd data-latest="size">&mdash;</dd></div>
+      <div data-hide-if-empty><dt>Works on</dt><dd data-latest="min">&mdash;</dd></div>
+      <div data-hide-if-empty><dt>Build type</dt><dd data-latest="signing">&mdash;</dd></div>
+      <div data-hide-if-empty><dt>File name</dt><dd class="data" data-latest="file">&mdash;</dd></div>
+      <div data-hide-if-empty id="verify-row"><dt>SHA-256</dt><dd class="hash"><code data-latest="sha">&mdash;</code><span id="hash-slot"></span></dd></div>
+    </dl>
+  </div>
+</div>
+
+<section class="section section--tint">
+  <div class="wrap release">
+    <div><h2 style="font-size:var(--t-3xl)">What is new in this version</h2></div>
+    <div class="notes" id="latest-notes"></div>
+  </div>
+</section>
+
+<section class="section" id="install">
+  <div class="wrap">
+    <div class="section-head"><h2>Install it</h2><p>CallerTune is not on Google Play, so Android will ask a few questions the first time.</p></div>
+    <ol class="install">
+      <li><div><h3>Download the file</h3><p>Tap Download APK. Check the file size above first if you are on mobile data.</p></div></li>
+      <li><div><h3>Open it</h3><p>Open the file from your browser's downloads or from the Files app.</p></div></li>
+      <li><div><h3>Allow the install</h3><p>Android asks you to allow installs from that app (your browser or Files). Allow it for this install. You can switch it off again afterwards.</p></div></li>
+      <li><div><h3>Confirm</h3><p>Tap Install. Google Play Protect may say the app is unrecognised. That happens because CallerTune is not distributed through Google Play. If you want to be sure the file is the one published here, check its SHA-256 value first.</p></div></li>
+      <li><div><h3>Open CallerTune</h3><p>It asks for each permission only when you open the screen that needs it, and says why.</p></div></li>
+    </ol>
+    <p style="margin-top:28px"><a class="link-arrow" href="support.html">More help in Support <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  </div>
+</section>
+
+<section class="section section--tint" id="verify">
+  <div class="wrap">
+    <div class="section-head"><h2>Check the file</h2><p>A SHA-256 value is a fingerprint of the file. If yours matches the one above, the file has not been changed or damaged on the way.</p></div>
+    <div class="measure">
+      <p>On a computer, or in a terminal app on your phone such as Termux, run this in the folder that holds the download:</p>
+      <pre><code id="verify-command">sha256sum app-debug.apk</code></pre>
+      <p>Compare the long result with the SHA-256 value shown above. Every character must match.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="previous">
+  <div class="wrap">
+    <div class="section-head"><h2>Previous versions</h2></div>
+    <ul class="prior" id="prior-list"></ul>
+    <p style="margin-top:28px"><a class="link-arrow" href="releases.html">Full release history <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  </div>
+</section>
+
+</main>
+<footer id="site-footer" class="site-footer"><div class="wrap"><p><a href="about.html">About</a> &nbsp; <a href="open-source.html">Open source</a> &nbsp; <a href="support.html">Support</a></p></div></footer>
+</body>
+</html>

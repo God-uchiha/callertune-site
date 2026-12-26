@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CallerTune: a different ringtone for every contact</title>
+<meta name="description" content="CallerTune is a free, open-source Android app that gives each of your contacts their own ringtone from audio files you choose. No account, no ads, nothing uploaded.">
+<meta name="theme-color" content="#101316">
+<meta name="color-scheme" content="dark">
+<meta property="og:site_name" content="CallerTune">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CallerTune: a different ringtone for every contact">
+<meta property="og:description" content="CallerTune is a free, open-source Android app that gives each of your contacts their own ringtone from audio files you choose. No account, no ads, nothing uploaded.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="bitter-var.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="dmsans-var.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script type="module" src="main.js"></script>
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header" class="site-header"><noscript><div class="wrap header-inner"><a class="brand" href="index.html"><span>CallerTune</span></a><nav class="nav" style="display:flex" aria-label="Main"><a href="features.html">Features</a><a href="screenshots.html">Screenshots</a><a href="downloads.html">Downloads</a><a href="releases.html">Releases</a><a href="open-source.html">Open source</a><a href="support.html">Support</a></nav></div></noscript></header>
+<main id="main">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div>
+        <h1>A different sound for every caller.</h1>
+        <p class="hero__lede">CallerTune is a free, open-source Android app that gives each of your contacts their own ringtone, from audio files you choose. Your contacts and audio stay on your phone.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://github.com/God-uchiha/callertune-updates/releases/latest" data-apk><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg><span data-apk-label>Download APK</span></a>
+          <a class="btn btn--ghost" href="features.html">Explore features</a>
+        </div>
+        <p class="hero__note">Not on Google Play: you install it from the file. <a href="support.html#install">How to install</a></p>
+      </div>
+      <div id="hero-visual">
+        <figure class="ledger" role="img" aria-label="Illustration: four example contacts, each with a different sound shape, and a flat line for everyone else.">
+          <ul class="ledger__rows list-reset" id="ledger-rows" aria-hidden="true"></ul>
+          <figcaption>An illustration of the idea. The names and sound shapes are examples, not a screenshot.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div id="latest-release">
+      <div class="state" data-state hidden></div>
+      <dl class="facts">
+        <div><dt>Latest version</dt><dd class="data" data-latest="version">&mdash;</dd></div>
+        <div data-hide-if-empty><dt>Released</dt><dd><time data-latest="date">&mdash;</time></dd></div>
+        <div data-hide-if-empty><dt>File size</dt><dd data-latest="size">&mdash;</dd></div>
+        <div data-hide-if-empty><dt>Works on</dt><dd data-latest="min">&mdash;</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="what">
+  <div class="wrap intro">
+    <p class="intro__statement">You hear the ringtone and already know who is calling.</p>
+    <div class="intro__text">
+      <p>Every phone rings the same for everyone until you tell it otherwise. Android keeps a ringtone field on each contact. CallerTune is a focused way to fill it in: pick the person, pick the sound, listen to it, and see that it saved.</p>
+      <p>The sound is written into the contact itself, so your phone's normal call screen plays it. CallerTune reads the value back before it says the job is done, and it tells you plainly when a phone is likely to ignore the setting.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <ol class="steps list-reset" aria-label="How it works">
+      <li><h3>Choose a contact</h3><p>Contacts are read from Android when needed. If someone has several numbers, you pick the one that counts.</p></li>
+      <li><h3>Choose a sound</h3><p>Pick an audio file with Android's file picker, then preview it before it becomes theirs.</p></li>
+      <li><h3>Let them call</h3><p>Android plays that sound when they ring. Contacts you leave alone keep your phone's usual ringtone.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--tint" id="inside">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What is in the app</h2>
+      <p>Each feature is marked as available or experimental, so you know what to expect.</p>
+    </div>
+    <div>
+      <div class="state" data-state hidden></div>
+      <ul class="index" id="feature-index"></ul>
+    </div>
+    <p class="index-foot"><a class="link-arrow" href="features.html">All features in detail <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  </div>
+</section>
+
+<section class="section" id="limits">
+  <div class="wrap">
+    <div class="section-head"><h2>Straight about the limits</h2></div>
+    <div class="limits">
+      <div><h3>Some phones ignore it</h3><p>Android lets every contact have a ringtone, but some phone makers and dialer apps do not honour it. CallerTune saves the choice and says so when it cannot promise the result.</p></div>
+      <div><h3>It is not a caller tune</h3><p>The sound plays on your phone when someone calls you. It is not the song callers hear while they wait. That feature belongs to your mobile operator.</p></div>
+      <div><h3>It is a large download</h3><p>The app includes a calling library that makes the file about 190 MB. It is not on Google Play, so you install it from the file.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="latest">
+  <div class="wrap release">
+    <div>
+      <div class="release__version"><span aria-hidden="true">v</span><b data-latest="version">&mdash;</b></div>
+      <p class="release__title" data-latest="title"></p>
+      <p class="muted" data-latest="summary" style="max-width:40ch"></p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="https://github.com/God-uchiha/callertune-updates/releases/latest" data-apk><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg><span data-apk-label>Download APK</span></a>
+        <a class="btn btn--ghost" href="downloads.html">Downloads and checksum</a>
+      </div>
+      <p style="margin-top:22px"><a class="link-arrow" href="releases.html">Every release <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+    </div>
+    <div class="notes" id="latest-notes"><p class="muted">Release notes load here.</p></div>
+  </div>
+</section>
+
+<section class="section" id="open">
+  <div class="wrap intro">
+    <p class="intro__statement">Open source, so you can check every claim.</p>
+    <div class="intro__text">
+      <p>CallerTune is free software under the GNU AGPL-3.0. There is no account, no advertising and no analytics. The code that reads your contacts is public.</p>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn btn--ghost" href="https://github.com/God-uchiha/callertune" data-link="repo"><svg class="icon icon--fill" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View the source</a>
+        <a class="btn btn--ghost" href="open-source.html">Licence and contributing</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer id="site-footer" class="site-footer"><div class="wrap"><p><a href="about.html">About</a> &nbsp; <a href="open-source.html">Open source</a> &nbsp; <a href="support.html">Support</a></p></div></footer>
+</body>
+</html>
