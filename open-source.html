@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open source: CallerTune</title>
+<meta name="description" content="CallerTune is free software under the GNU AGPL-3.0. Find the source code, the licence, and how to report bugs or contribute.">
+<meta name="theme-color" content="#101316">
+<meta name="color-scheme" content="dark">
+<meta property="og:site_name" content="CallerTune">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Open source: CallerTune">
+<meta property="og:description" content="CallerTune is free software under the GNU AGPL-3.0. Find the source code, the licence, and how to report bugs or contribute.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/bitter-var.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/dmsans-var.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="module" src="assets/js/main.js"></script>
+</head>
+<body data-page="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header" class="site-header"><noscript><div class="wrap header-inner"><a class="brand" href="index.html"><span>CallerTune</span></a><nav class="nav" style="display:flex" aria-label="Main"><a href="features.html">Features</a><a href="screenshots.html">Screenshots</a><a href="downloads.html">Downloads</a><a href="releases.html">Releases</a><a href="open-source.html">Open source</a><a href="support.html">Support</a></nav></div></noscript></header>
+<main id="main">
+
+<div class="wrap">
+  <div class="page-head">
+    <h1>Open source</h1>
+    <p>CallerTune is free software. Read the code, run it, change it and share it.</p>
+  </div>
+  <div class="prose">
+    <section>
+      <h2>Source code</h2>
+      <p>The whole app lives in one public repository on GitHub.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://github.com/God-uchiha/callertune" data-link="repo"><svg class="icon icon--fill" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Open the repository</a></div>
+    </section>
+    <section id="license">
+      <div class="license-mark">AGPL-3.0</div>
+      <h2>Licence</h2>
+      <p>CallerTune is released under the GNU Affero General Public License, version 3.</p>
+      <p>In plain words: you may use, study, change and share CallerTune. If you share a modified version, or let people use one over a network, you must offer them its source code under the same licence. The Linphone library that powers app calling is also available under the AGPL, which is one reason this licence fits.</p>
+      <p class="faint" style="font-size:.95rem">This is a summary, not legal advice. The licence text is the authority.</p>
+      <div class="btn-row"><a class="btn btn--ghost" href="https://github.com/God-uchiha/callertune/blob/main/LICENSE" data-link="license">Read the LICENSE file</a></div>
+    </section>
+    <section>
+      <h2>Contributing</h2>
+      <ul class="plain">
+        <li><strong>Report a problem.</strong> Open an issue and say which phone and Android version you use, and what you did. Please leave phone numbers and names out.</li>
+        <li><strong>Suggest an improvement.</strong> Issues are also the place for ideas.</li>
+        <li><strong>Send code.</strong> Open a pull request. Read AGENTS.md in the repository first: it lists the project's rules, such as no new permissions or exported components without a written reason.</li>
+      </ul>
+      <p style="margin-top:20px">Before you send a change, run the project's checks from the repository folder:</p>
+<pre><code>sh tools/run-tests.sh
+sh tools/security-check.sh</code></pre>
+      <div class="btn-row"><a class="btn btn--ghost" href="https://github.com/God-uchiha/callertune/issues" data-link="issues">Open an issue</a></div>
+    </section>
+    <section>
+      <h2>Building it</h2>
+      <p>CallerTune is a standard Android Gradle project written in Java and XML, with a minimum of Android 7.0 (API 24). The maintainer builds it on a phone with Code On The Go. The repository says which libraries it uses and why.</p>
+    </section>
+  </div>
+</div>
+
+</main>
+<footer id="site-footer" class="site-footer"><div class="wrap"><p><a href="about.html">About</a> &nbsp; <a href="open-source.html">Open source</a> &nbsp; <a href="support.html">Support</a></p></div></footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+{
+  "$comment": "Add real screenshots only. Put the image in assets/screenshots/, then add an entry below. 'hero': true shows that screen next to the headline on the home page (use one). Recommended: PNG or JPG, about 1080 px wide, no personal contact photos or phone numbers. 'alt' describes the screen for people using screen readers.",
+  "screenshots": []
+}

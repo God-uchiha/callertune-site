@@ -1,0 +1,11 @@
+{
+  "name": "CallerTune",
+  "tagline": "A different sound for every caller.",
+  "repoUrl": "https://github.com/God-uchiha/callertune",
+  "issuesUrl": "https://github.com/God-uchiha/callertune/issues",
+  "licenseUrl": "https://github.com/God-uchiha/callertune/blob/main/LICENSE",
+  "licenseName": "GNU AGPL-3.0",
+  "releasesPageUrl": "https://github.com/God-uchiha/callertune-updates/releases",
+  "latestReleaseFallbackUrl": "https://github.com/God-uchiha/callertune-updates/releases/latest",
+  "updateAddress": null
+}
