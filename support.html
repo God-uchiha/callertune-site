@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support and FAQ: CallerTune</title>
+<meta name="description" content="Help with installing the CallerTune APK, Android compatibility, setting contact ringtones, importing audio, permissions, updating and reporting bugs.">
+<meta name="theme-color" content="#08090b">
+<meta name="color-scheme" content="dark">
+<meta property="og:site_name" content="CallerTune">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Support and FAQ: CallerTune">
+<meta property="og:description" content="Help with installing the CallerTune APK, Android compatibility, setting contact ringtones, importing audio, permissions, updating and reporting bugs.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="anton.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="dmsans-var.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script type="module" src="main.js"></script>
+</head>
+<body data-page="support">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header" class="site-header"><noscript><div class="wrap header-inner"><a class="brand" href="index.html"><span>CallerTune</span></a><nav class="nav" style="display:flex" aria-label="Main"><a href="features.html">Features</a><a href="screenshots.html">Screenshots</a><a href="downloads.html">Downloads</a><a href="releases.html">Releases</a><a href="open-source.html">Open source</a><a href="support.html">Support</a></nav></div></noscript></header>
+<main id="main">
+
+<div class="wrap">
+  <div class="page-head">
+    <h1 data-lines data-now><span class="line"><span>Support</span></span></h1>
+    <p>Answers to the common questions. If yours is not here, open an issue and we will look.</p>
+  </div>
+  <div class="faq-layout">
+    <ul class="faq-toc list-reset" aria-label="Sections">
+      <li><a href="#install">Installing</a></li>
+      <li><a href="#using">Using the app</a></li>
+      <li><a href="#privacy">Permissions and privacy</a></li>
+      <li><a href="#updates">Updates and bugs</a></li>
+    </ul>
+    <div>
+      <section class="faq-group" id="install">
+        <h2>Installing</h2>
+        <details><summary>How do I install the APK?</summary><div class="answer"><ol><li>Download the file from the <a href='downloads.html'>Downloads</a> page.</li><li>Open it from your browser's downloads or the Files app.</li><li>When Android asks, allow installs from that app.</li><li>Tap Install.</li></ol><p>Android may show a Play Protect warning because the app is not from Google Play. You can check the file's SHA-256 value on the Downloads page before installing.</p></div></details>
+        <details><summary>Which Android versions does it support?</summary><div class="answer"><p>Android 7.0 (API 24) and newer. It has been developed and tested on a OnePlus Nord 2. It has not been tested on every phone, so behaviour on other makers' phones may differ.</p></div></details>
+        <details><summary>Why is the download so large?</summary><div class="answer"><p>The calling library used for app calls (SIP) accounts for most of the roughly 190 MB.</p></div></details>
+        <details><summary>Android blocks the install or says the setting is restricted. What now?</summary><div class="answer"><p>Allow installs from the app you used to open the file (browser or Files) in Settings. On Android 13 and newer, some permissions can be blocked for apps installed outside Google Play. If a permission switch is greyed out, open the app's info page, open the three-dot menu and choose Allow restricted settings.</p></div></details>
+      </section>
+
+      <section class="faq-group" id="using">
+        <h2>Using the app</h2>
+        <details><summary>How do I set a custom ringtone for a contact?</summary><div class="answer"><ol><li>Import an audio file in the sound library, if you have not already.</li><li>Open the contact from People.</li><li>Choose their sound and listen to it.</li><li>Save. CallerTune reads the saved value back and shows Verified when it matches.</li></ol><p>To go back, remove the custom ringtone on the same screen.</p></div></details>
+        <details><summary>How do I import audio files?</summary><div class="answer"><p>Open the sound library and choose Import audio. Android's own file picker opens, where you can browse Downloads, Music or any other folder. MP3 and other formats Android can play work. CallerTune keeps permission to read the file you picked and shows its name and length.</p><p>If you later move or delete the original file, Android can no longer play it. Import it again.</p></div></details>
+        <details><summary>I assigned a ringtone but my phone still plays the usual one.</summary><div class="answer"><ul><li>Check that the phone is not on silent or vibrate.</li><li>On a dual-SIM phone, a per-SIM ringtone setting can override contact ringtones.</li><li>If the person is saved twice with the same number, assign the sound to each entry.</li><li>Some phone makers and dialer apps ignore contact ringtones. Try your phone's own dialer.</li><li>Calls inside WhatsApp and similar apps never use contact ringtones.</li></ul><p>To test it for real, ask the person to call you and tell you what you hear.</p></div></details>
+        <details><summary>Do callers hear this ringtone?</summary><div class="answer"><p>No. It plays on your phone when someone calls you. The song a caller hears while waiting is a caller tune, a service from your mobile operator. CallerTune cannot set it.</p></div></details>
+      </section>
+
+      <section class="faq-group" id="privacy">
+        <h2>Permissions and privacy</h2>
+        <details><summary>What permissions does CallerTune ask for, and why?</summary><div class="answer"><p>Each one is requested when you open the feature that needs it. If you say no, that feature explains what to do and the rest of the app keeps working.</p><dl><div><dt>Contacts</dt><dd>Show your contacts and save a ringtone on one.</dd></div><div><dt>Phone state, make calls</dt><dd>Know when a call ends, choose a SIM, and use the Call button.</dd></div><div><dt>Call history</dt><dd>Only for Recents. Read live, never stored or sent.</dd></div><div><dt>Microphone</dt><dd>Only for speaking to the voice assistant.</dd></div><div><dt>Notifications</dt><dd>Update and screening notices.</dd></div><div><dt>Modify system settings</dt><dd>Only to set your phone's default ringtone, if you choose to.</dd></div><div><dt>Internet</dt><dd>Update checks and the optional online features.</dd></div><div><dt>Install packages</dt><dd>Install a verified update, after you confirm.</dd></div><div><dt>Full-screen alerts, keep awake</dt><dd>Show an incoming call over the lock screen, and keep the screen off against your ear during a call.</dd></div></dl><p>On Android 9 and older, storage access is also requested so audio can be saved. Newer phones do not need it.</p></div></details>
+        <details><summary>Does CallerTune collect my data?</summary><div class="answer"><p>No. It has no account, no ads, no analytics and no server of its own. Contacts, audio files and call details stay on your phone. The source code is public, so you can check.</p></div></details>
+        <details><summary>How do I remove all my CallerTune data?</summary><div class="answer"><p>Open Settings in the app and choose Erase all CallerTune data. Uninstalling the app also removes it. Ringtones already saved on your contacts belong to Android's contact record, so remove them first in CallerTune if you want contacts back to normal.</p></div></details>
+      </section>
+
+      <section class="faq-group" id="updates">
+        <h2>Updates and bugs</h2>
+        <details><summary>How do I update CallerTune?</summary><div class="answer"><p>Download the newest APK from <a href='downloads.html'>Downloads</a> and install it over the old one. It keeps your settings and saved ringtones. The new file must be signed with the same key as the one you have, so install builds from this site only.</p><p>The app also has an Update Center that checks a published update file, verifies the download with SHA-256, and asks you before installing.</p><div id='update-address' hidden><p>Update address to enter in the app: <code></code></p></div></div></details>
+        <details><summary>How do I report a bug?</summary><div class="answer"><p>Open an issue on <a href='https://github.com/God-uchiha/callertune/issues' data-link='issues'>GitHub</a>. Please include:</p><ul><li>your phone model and Android version,</li><li>the CallerTune version,</li><li>what you did and what happened instead.</li></ul><p>Leave out phone numbers, contact names and audio files.</p></div></details>
+        <details><summary>Is it free? Will it ever show ads?</summary><div class="answer"><p>It is free and open source under the GNU AGPL-3.0, with no ads.</p></div></details>
+      </section>
+    </div>
+  </div>
+</div>
+
+</main>
+<footer id="site-footer" class="site-footer"><div class="wrap"><p><a href="about.html">About</a> &nbsp; <a href="open-source.html">Open source</a> &nbsp; <a href="support.html">Support</a></p></div></footer>
+</body>
+</html>
