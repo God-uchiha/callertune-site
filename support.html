@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://callertune.goatcounter.com; font-src 'self'; connect-src 'self' https://callertune.goatcounter.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="boot.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -20,6 +20,7 @@
 <link rel="preload" href="dmsans-var.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="site.css">
 <script type="module" src="main.js"></script>
+<script data-goatcounter="https://callertune.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body data-page="support">
 <a class="skip" href="#main">Skip to content</a>
@@ -58,7 +59,7 @@
       <section class="faq-group" id="privacy">
         <h2>Permissions and privacy</h2>
         <details><summary>What permissions does CallerTune ask for, and why?</summary><div class="answer"><p>Each one is requested when you open the feature that needs it. If you say no, that feature explains what to do and the rest of the app keeps working.</p><dl><div><dt>Contacts</dt><dd>Show your contacts and save a ringtone on one.</dd></div><div><dt>Phone state, make calls</dt><dd>Know when a call ends, choose a SIM, and use the Call button.</dd></div><div><dt>Call history</dt><dd>Only for Recents. Read live, never stored or sent.</dd></div><div><dt>Microphone</dt><dd>Only for speaking to the voice assistant.</dd></div><div><dt>Notifications</dt><dd>Update and screening notices.</dd></div><div><dt>Modify system settings</dt><dd>Only to set your phone's default ringtone, if you choose to.</dd></div><div><dt>Internet</dt><dd>Update checks and the optional online features.</dd></div><div><dt>Install packages</dt><dd>Install a verified update, after you confirm.</dd></div><div><dt>Full-screen alerts, keep awake</dt><dd>Show an incoming call over the lock screen, and keep the screen off against your ear during a call.</dd></div></dl><p>On Android 9 and older, storage access is also requested so audio can be saved. Newer phones do not need it.</p></div></details>
-        <details><summary>Does CallerTune collect my data?</summary><div class="answer"><p>No. It has no account, no ads, no analytics and no server of its own. Contacts, audio files and call details stay on your phone. The source code is public, so you can check.</p></div></details>
+        <details><summary>Does CallerTune collect my data?</summary><div class="answer"><p>No. The app has no account, no ads, no analytics and no server of its own. (This website counts visits with GoatCounter, which uses no cookies and stores no personal details.) Contacts, audio files and call details stay on your phone. The source code is public, so you can check.</p></div></details>
         <details><summary>How do I remove all my CallerTune data?</summary><div class="answer"><p>Open Settings in the app and choose Erase all CallerTune data. Uninstalling the app also removes it. Ringtones already saved on your contacts belong to Android's contact record, so remove them first in CallerTune if you want contacts back to normal.</p></div></details>
       </section>
 

@@ -87,6 +87,7 @@ export function renderFooter() {
           ["Report a bug", "https://github.com/God-uchiha/callertune/issues", { "data-link": "issues" }]]))),
     el("div", { class: "footer-base" },
       el("span", {}, `CallerTune is free software under the GNU AGPL-3.0.`),
-      el("span", {}, `Not on Google Play. Android is a trademark of Google LLC.`)),
+      el("span", {}, `Not on Google Play. Android is a trademark of Google LLC.`),
+      el("span", {}, `This website counts visits with GoatCounter. It uses no cookies and stores no personal details. The app has no analytics.`)),
     el("div", { class: "footer-mark", "aria-hidden": "true" }, "CallerTune")));
 }
