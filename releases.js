@@ -6,7 +6,7 @@ function problemWith(r) {
   if (!r || typeof r !== "object") return "it is not an object";
   if (typeof r.version !== "string" || !r.version) return "version is missing";
   if (!Number.isFinite(r.versionCode)) return "versionCode must be a number";
-  if (typeof r.apkUrl !== "string" || !r.apkUrl.startsWith("https://")) return "apkUrl must start with https://";
+  if (typeof r.apkUrl !== "string" || !r.apkUrl.startsWith("https://github.com/")) return "apkUrl must start with https://github.com/";
   if (r.date && !/^\d{4}-\d{2}-\d{2}$/.test(r.date)) return "date must look like 2026-12-25";
   if (r.sha256 && !/^[0-9a-f]{64}$/i.test(r.sha256)) return "sha256 must be 64 hex characters";
   return null;
@@ -44,7 +44,7 @@ export function bindLatest(r) {
     }
   }
   for (const a of document.querySelectorAll("a[data-apk]")) a.setAttribute("href", r.apkUrl);
-  for (const a of document.querySelectorAll("a[data-release-page]")) if (r.pageUrl) a.setAttribute("href", r.pageUrl);
+  for (const a of document.querySelectorAll("a[data-release-page]")) if (typeof r.pageUrl === "string" && r.pageUrl.startsWith("https://github.com/")) a.setAttribute("href", r.pageUrl);
   for (const n of document.querySelectorAll("[data-apk-label]")) n.textContent = `Download APK v${r.version}`;
 }
 

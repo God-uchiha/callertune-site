@@ -495,3 +495,23 @@ details[open] > summary { color: var(--cyan); }
 .section--tint .limits > div { border-color: var(--line-strong); }
 .section--tint .limits h3 { color: var(--cyan); }
 .section--tint .limits p { color: var(--ink-2); }
+
+/* ---------- Admin page (private release helper) ---------- */
+.admin { max-width: 760px; padding-block: clamp(32px, 6vw, 72px); }
+.admin h1 { font-family: var(--font-display); text-transform: uppercase; font-weight: 400; font-size: var(--t-3xl); line-height: 1; margin-bottom: 16px; }
+.admin-note { border-left: 3px solid var(--amber); padding: 14px 0 14px 18px; color: var(--ink-2); margin-block: 24px 32px; max-width: 62ch; }
+.admin-form { display: grid; gap: 22px; }
+.admin-form fieldset { border: 1px solid var(--line-strong); padding: 20px; display: grid; gap: 18px; min-inline-size: 0; }
+.admin-form legend { padding: 0 8px; font-weight: 700; }
+.admin-form label { display: grid; gap: 6px; font-weight: 600; color: var(--ink); }
+.admin-form small { font-weight: 400; color: var(--ink-3); }
+.admin-form input, .admin-form textarea { width: 100%; min-height: 48px; padding: 10px 12px; background: var(--bg-2); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 2px; font: inherit; }
+.admin-form textarea { min-height: 96px; resize: vertical; }
+.admin-form input:focus-visible, .admin-form textarea:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+.admin-form .row { display: grid; gap: 18px; }
+@media (min-width: 640px) { .admin-form .row { grid-template-columns: 1fr 1fr; } }
+.admin-problems { margin: 0; padding: 14px 18px 14px 36px; border: 1px solid var(--amber); color: var(--amber); }
+.admin-out { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.85rem; min-height: 260px; }
+.admin-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.admin-actions .btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none; box-shadow: none; }
+.admin ol { padding-left: 1.2em; display: grid; gap: 8px; color: var(--ink-2); }

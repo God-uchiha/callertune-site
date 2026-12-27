@@ -2,7 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>document.documentElement.classList.add("js")</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="boot.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CallerTune: a different ringtone for every contact</title>
 <meta name="description" content="CallerTune is a free, open-source Android app that gives each of your contacts their own ringtone from audio files you choose. No account, no ads, nothing uploaded.">

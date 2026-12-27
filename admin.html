@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="boot.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Release helper: CallerTune</title>
+<meta name="description" content="Private helper that prepares a new releases.json.">
+<meta name="theme-color" content="#08090b">
+<meta name="color-scheme" content="dark">
+<meta property="og:site_name" content="CallerTune">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Release helper: CallerTune">
+<meta property="og:description" content="Private helper that prepares a new releases.json.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="anton.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="dmsans-var.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script type="module" src="main.js"></script>
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body data-page="admin">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header" class="site-header"><noscript><div class="wrap header-inner"><a class="brand" href="index.html"><span>CallerTune</span></a><nav class="nav" style="display:flex" aria-label="Main"><a href="features.html">Features</a><a href="screenshots.html">Screenshots</a><a href="downloads.html">Downloads</a><a href="releases.html">Releases</a><a href="open-source.html">Open source</a><a href="support.html">Support</a></nav></div></noscript></header>
+<main id="main">
+
+<div class="wrap admin">
+  <h1>Release helper</h1>
+  <p id="current" class="muted">Loading the current release list.</p>
+  <div class="state" id="admin-state" hidden></div>
+  <p class="admin-note"><strong>This page does not log you in and cannot publish anything.</strong> It only prepares a new <code>releases.json</code> on your own device. Your site changes only when you upload that file to your GitHub repository, and only your GitHub login can do that.</p>
+  <form id="admin-form" class="admin-form" hidden>
+    <fieldset><legend>1. The APK</legend>
+      <label for="f-apk">Choose the APK file<small>The checksum and size are worked out here on your device. The file is not uploaded anywhere.</small><input id="f-apk" type="file" accept=".apk,application/vnd.android.package-archive"></label>
+      <p id="hash-status" class="muted" role="status" aria-live="polite"></p>
+      <label for="f-sha">SHA-256<small>Filled in from the file. You can also paste it.</small><input id="f-sha" type="text" autocomplete="off" placeholder="64 characters"></label>
+      <div class="row"><label for="f-file">File name on GitHub<small>Must match the file you attach to the GitHub release exactly.</small><input id="f-file" type="text" autocomplete="off" placeholder="CallerTune-1.2.apk"></label><label for="f-size">Size shown on the site<input id="f-size" type="text" autocomplete="off" placeholder="About 190 MB"></label></div>
+    </fieldset>
+    <fieldset><legend>2. The release</legend>
+      <div class="row"><label for="f-version">Version<input id="f-version" type="text" autocomplete="off" placeholder="1.2"></label><label for="f-code">Version code<small>Must be higher than the last one.</small><input id="f-code" type="text" autocomplete="off" placeholder=""></label></div>
+      <div class="row"><label for="f-date">Release date<small>Year-month-day</small><input id="f-date" type="text" autocomplete="off" placeholder="2026-12-25"></label><label for="f-title">Title<input id="f-title" type="text" autocomplete="off" placeholder="Short and plain"></label></div>
+      <label for="f-summary">One-line summary<small>Optional.</small><textarea id="f-summary"></textarea></label>
+      <label for="f-new">New<small>One item per line. Optional.</small><textarea id="f-new"></textarea></label>
+      <label for="f-improved">Improved<small>One item per line. Optional.</small><textarea id="f-improved"></textarea></label>
+      <label for="f-fixed">Fixed<small>One item per line. Optional.</small><textarea id="f-fixed"></textarea></label>
+      <div class="row"><label for="f-android">Android needed<input id="f-android" type="text" autocomplete="off" placeholder="Android 7.0 (API 24) or newer"></label><label for="f-signing">Signing<input id="f-signing" type="text" autocomplete="off" placeholder="Debug-signed build"></label></div>
+    </fieldset>
+    <ul id="problems" class="admin-problems" hidden></ul>
+    <fieldset><legend>3. Publish it</legend>
+      <ol>
+        <li>On GitHub, open <strong>callertune-updates</strong>, then Releases, then Create a new release. Use the tag <code>v</code> plus the version, and attach the APK with the exact file name above. Use <em>Copy release notes</em> below for the description.</li>
+        <li>Tap <em>Download releases.json</em> below, then upload that one file to the <strong>callertune-site</strong> repository and commit.</li>
+        <li>Wait about a minute, then open the Downloads page in a private tab and tap Download.</li>
+      </ol>
+      <label for="out">New releases.json<textarea id="out" class="admin-out" readonly></textarea></label>
+      <div class="admin-actions">
+        <button type="button" class="btn btn--primary" id="btn-download" disabled>Download releases.json</button>
+        <button type="button" class="btn btn--ghost" id="btn-copy" disabled>Copy releases.json</button>
+        <button type="button" class="btn btn--ghost" id="btn-notes" disabled>Copy release notes</button>
+      </div>
+    </fieldset>
+  </form>
+</div>
+</main>
+<footer id="site-footer" class="site-footer"><div class="wrap"><p><a href="about.html">About</a> &nbsp; <a href="open-source.html">Open source</a> &nbsp; <a href="support.html">Support</a></p></div></footer>
+</body>
+</html>

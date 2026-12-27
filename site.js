@@ -19,6 +19,6 @@ export async function applySiteLinks() {
   const map = { repo: site.repoUrl, issues: site.issuesUrl, license: site.licenseUrl, releases: site.releasesPageUrl };
   for (const a of hooks) {
     const url = map[a.dataset.link];
-    if (url) a.setAttribute("href", url);
+    if (typeof url === "string" && url.startsWith("https://github.com/")) a.setAttribute("href", url);
   }
 }

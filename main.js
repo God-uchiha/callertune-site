@@ -11,7 +11,8 @@ const PAGES = {
   downloads: () => import("./page-downloads.js"),
   releases: () => import("./page-releases.js"),
   screenshots: () => import("./page-screenshots.js"),
-  support: () => import("./page-support.js")
+  support: () => import("./page-support.js"),
+  admin: () => import("./page-admin.js")
 };
 
 renderHeader(page);
