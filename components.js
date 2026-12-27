@@ -42,7 +42,8 @@ export function renderHeader(page) {
     brand(),
     el("nav", { class: "nav", "aria-label": "Main" }, ...navLinks(page, "")),
     cta, toggle);
-  header.replaceChildren(inner, sheet);
+  header.replaceChildren(inner);
+  document.body.append(sheet);
 
   const close = () => {
     sheet.hidden = true;
