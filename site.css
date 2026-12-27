@@ -515,3 +515,9 @@ details[open] > summary { color: var(--cyan); }
 .admin-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .admin-actions .btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none; box-shadow: none; }
 .admin ol { padding-left: 1.2em; display: grid; gap: 8px; color: var(--ink-2); }
+.admin-stats { border: 1px solid var(--line-strong); padding: 20px; margin-bottom: 32px; display: grid; gap: 12px; }
+.admin-stats h2 { font-size: var(--t-2xl, 1.6rem); }
+.stats-total { font-family: var(--font-display); font-size: var(--t-3xl); line-height: 1; color: var(--cyan); margin: 0 0 8px; }
+.stats-table { width: 100%; border-collapse: collapse; }
+.stats-table th, .stats-table td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.stats-table .num { text-align: right; font-variant-numeric: tabular-nums; }

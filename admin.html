@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="boot.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,6 +32,12 @@
   <p id="current" class="muted">Loading the current release list.</p>
   <div class="state" id="admin-state" hidden></div>
   <p class="admin-note"><strong>This page does not log you in and cannot publish anything.</strong> It only prepares a new <code>releases.json</code> on your own device. Your site changes only when you upload that file to your GitHub repository, and only your GitHub login can do that.</p>
+  <section class="admin-stats" aria-labelledby="stats-h">
+    <h2 id="stats-h">APK downloads</h2>
+    <p class="muted">Counted by GitHub each time the APK file is downloaded, from your site or any other link. It does not count people who only looked at a page.</p>
+    <div id="stats-body" class="muted" role="status" aria-live="polite">Loading.</div>
+    <p><button type="button" class="btn btn--ghost btn--sm" id="btn-stats">Refresh</button></p>
+  </section>
   <form id="admin-form" class="admin-form" hidden>
     <fieldset><legend>1. The APK</legend>
       <label for="f-apk">Choose the APK file<small>The checksum and size are worked out here on your device. The file is not uploaded anywhere.</small><input id="f-apk" type="file" accept=".apk,application/vnd.android.package-archive"></label>

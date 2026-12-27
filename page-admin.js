@@ -80,7 +80,38 @@ async function copy(text, btn) {
   }
 }
 
+async function loadStats() {
+  const body = $("stats-body");
+  const m = baseUrl.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/releases$/);
+  if (!m) { body.textContent = "Could not work out the GitHub repository from site.json."; return; }
+  body.textContent = "Loading.";
+  try {
+    const res = await fetch(`https://api.github.com/repos/${m[1]}/releases?per_page=30`, { headers: { Accept: "application/vnd.github+json" } });
+    if (res.status === 403 || res.status === 429) throw new Error("GitHub is limiting requests from this network. Try again in an hour.");
+    if (!res.ok) throw new Error(`GitHub answered ${res.status}. Is the repository public?`);
+    const list = await res.json();
+    let total = 0;
+    const rows = [];
+    for (const rel of list) {
+      for (const a of rel.assets || []) {
+        if (!/\.apk$/i.test(a.name)) continue;
+        total += a.download_count;
+        rows.push(el("tr", {}, el("td", {}, rel.tag_name), el("td", {}, a.name), el("td", { class: "num" }, a.download_count.toLocaleString("en-GB"))));
+      }
+    }
+    if (!rows.length) { body.textContent = "No APK files are attached to any release yet."; return; }
+    body.replaceChildren(
+      el("p", { class: "stats-total" }, `${total.toLocaleString("en-GB")} total`),
+      el("table", { class: "stats-table" }, el("thead", {}, el("tr", {}, el("th", {}, "Release"), el("th", {}, "File"), el("th", { class: "num" }, "Downloads"))), el("tbody", {}, rows))
+    );
+  } catch (err) {
+    console.error("CallerTune admin: download counts failed.", err);
+    body.textContent = "Could not load the counts. " + (err.message || "");
+  }
+}
+
 export default async function () {
+  $("btn-stats").addEventListener("click", loadStats);
   const state = $("admin-state");
   try {
     const [data, site] = await Promise.all([getJson("releases.json"), getSite()]);
@@ -92,6 +123,7 @@ export default async function () {
     state.textContent = "Could not load the current releases.json. " + explain(err);
     return;
   }
+  loadStats();
   const maxCode = Math.max(0, ...releases.map((r) => r.versionCode || 0));
   $("current").textContent = releases.length
     ? `Live now: ${releases.length} release${releases.length === 1 ? "" : "s"}, newest version code ${maxCode}.`
