@@ -22,7 +22,7 @@ function render(latest, older) {
   else document.getElementById("verify").hidden = true;
 
   const cmd = document.getElementById("verify-command");
-  if (cmd) cmd.textContent = `sha256sum ${latest.fileName || "app-debug.apk"}`;
+  if (cmd) cmd.textContent = `sha256sum ${latest.fileName || "CallerTune.apk"}`;
 
   const list = document.getElementById("prior-list");
   if (!older.length) {
