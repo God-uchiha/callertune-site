@@ -521,3 +521,9 @@ details[open] > summary { color: var(--cyan); }
 .stats-table { width: 100%; border-collapse: collapse; }
 .stats-table th, .stats-table td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
 .stats-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* ---------- Fixes: long one-word page titles, hero with a screenshot ---------- */
+.page-head h1 { font-size: min(var(--t-hero), 14.5vw); overflow-wrap: normal; word-break: normal; max-width: 13ch; }
+@media (min-width: 980px) {
+  .hero__grid:has(#hero-visual:not(:empty)) .hero__title { font-size: clamp(3.4rem, 8.2vw, 8.4rem); }
+}

@@ -1,4 +1,69 @@
 {
   "$comment": "Add real screenshots only. Upload the image to this same folder, then add an entry below with \"src\": \"your-file.png\". 'hero': true shows that screen next to the headline on the home page (use one). Recommended: PNG or JPG, about 1080 px wide, no personal contact photos or phone numbers. 'alt' describes the screen for people using screen readers.",
-  "screenshots": []
+  "screenshots": [
+    {
+      "src": "shot-home-glass.jpg",
+      "alt": "Home screen in the glass look, with the count of people who have their own sound",
+      "caption": "Home: how many people have their own sound",
+      "width": 720,
+      "height": 1600,
+      "hero": true
+    },
+    {
+      "src": "shot-contacts-glass.jpg",
+      "alt": "Contacts list with search and favourites; names and numbers are blurred for privacy",
+      "caption": "Contacts (names and numbers blurred)",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "src": "shot-tunes-glass.jpg",
+      "alt": "Tunes screen listing ringtone actions such as giving someone a sound and the sound library",
+      "caption": "Tunes: sounds, people and the default ringtone",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "src": "shot-tunes-more-glass.jpg",
+      "alt": "Tunes screen scrolled down, showing calls and assistants, Appearance Studio, Settings and Check for updates",
+      "caption": "More tools: assistants, Appearance Studio, updates",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "src": "shot-keypad-glass.jpg",
+      "alt": "Phone keypad with a number field and a call button",
+      "caption": "Keypad",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "src": "shot-home-dark.jpg",
+      "alt": "Home screen in the dark look with a serif heading",
+      "caption": "Home in the dark look",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "src": "shot-contacts-dark.jpg",
+      "alt": "Contacts list in the dark look; names and numbers are blurred for privacy",
+      "caption": "Contacts in the dark look (blurred)",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "src": "shot-tunes-dark.jpg",
+      "alt": "Tunes screen in the dark look",
+      "caption": "Tunes in the dark look",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "src": "shot-tunes-more-dark.jpg",
+      "alt": "Tunes screen scrolled down in the dark look, showing assistants and app settings",
+      "caption": "More tools in the dark look",
+      "width": 720,
+      "height": 1600
+    }
+  ]
 }
